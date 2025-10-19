@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CineVerse — Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="details-page">
+  <!-- Header -->
+  <header class="site-header">
+    <h1 class="brand" onclick="location.href='welcome.html'">CineVerse</h1>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="series.html">Series</a>
+    </nav>
+  </header>
+
+  <!-- Details Section -->
+  <main class="details-container">
+    <div class="details-info">
+      <img id="poster" class="details-poster" alt="Poster" />
+      <div class="details-meta">
+        <h1 id="title"></h1>
+        <p id="release"></p>
+        <p id="rating"></p>
+        <p id="overview"></p>
+        <button id="watchBtn" class="watch-now-btn">▶ Watch Now</button>
+      </div>
+    </div>
+
+    <!-- Trailer -->
+    <div class="trailer-section">
+      <h2>Trailer</h2>
+      <div class="trailer-wrapper">
+        <iframe id="trailerFrame" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <!-- Similar -->
+    <div class="similar-section">
+      <h2>Similar Titles</h2>
+      <div id="similarList" class="card-grid"></div>
+    </div>
+  </main>
+
+  <script src="details.js" defer></script>
+</body>
+</html>

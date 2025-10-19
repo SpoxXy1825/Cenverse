@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CineVerse — Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://image.tmdb.org" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <h1 class="brand" onclick="location.href='welcome.html'">CineVerse</h1>
+    <nav class="nav-links">
+      <a class="active" href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="series.html">Series</a>
+    </nav>
+  </header>
+
+  <!-- HERO + SEARCH -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-inner">
+      <h2 class="hero-title">
+        <span class="spark">✨</span> Find Your Next Binge
+      </h2>
+      <p class="hero-subtitle">Search movies & series from TMDB — fast, clean, and beautiful.</p>
+
+      <!-- Pro Search -->
+      <div class="search-wrapper" role="search">
+        <span class="search-icon">🔎</span>
+        <input
+          id="searchInput"
+          class="search-input"
+          type="text"
+          placeholder="Search for a title, actor, or genre…"
+          aria-label="Search movies and series"
+          autocomplete="off"
+        />
+        <button id="clearBtn" class="clear-btn" aria-label="Clear">✕</button>
+        <div class="chips" role="tablist" aria-label="Search filter">
+          <button class="chip active" data-filter="multi" role="tab" aria-selected="true">All</button>
+          <button class="chip" data-filter="movie" role="tab" aria-selected="false">Movies</button>
+          <button class="chip" data-filter="tv" role="tab" aria-selected="false">Series</button>
+        </div>
+
+        <!-- Suggestions -->
+        <ul id="suggestions" class="suggestions" role="listbox" aria-label="Search suggestions"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT RAILS -->
+  <main class="content">
+    <!-- Trending -->
+    <section class="rail-section">
+      <div class="section-header">
+        <h3 class="section-title"><span class="accent">🔥</span> Trending Today</h3>
+        <div class="bar"></div>
+      </div>
+      <div class="rail">
+        <button class="rail-btn prev" aria-label="Scroll left">‹</button>
+        <div id="rail-trending" class="rail-track"></div>
+        <button class="rail-btn next" aria-label="Scroll right">›</button>
+      </div>
+    </section>
+
+    <!-- Popular Movies -->
+    <section class="rail-section">
+      <div class="section-header">
+        <h3 class="section-title"><span class="accent">🍿</span> Popular Movies</h3>
+        <div class="bar"></div>
+      </div>
+      <div class="rail">
+        <button class="rail-btn prev" aria-label="Scroll left">‹</button>
+        <div id="rail-pop-movies" class="rail-track"></div>
+        <button class="rail-btn next" aria-label="Scroll right">›</button>
+      </div>
+    </section>
+
+    <!-- Popular Series -->
+    <section class="rail-section">
+      <div class="section-header">
+        <h3 class="section-title"><span class="accent">📺</span> Popular Series</h3>
+        <div class="bar"></div>
+      </div>
+      <div class="rail">
+        <button class="rail-btn prev" aria-label="Scroll left">‹</button>
+        <div id="rail-pop-tv" class="rail-track"></div>
+        <button class="rail-btn next" aria-label="Scroll right">›</button>
+      </div>
+    </section>
+
+    <!-- Top Rated Movies -->
+    <section class="rail-section">
+      <div class="section-header">
+        <h3 class="section-title"><span class="accent">⭐</span> Top Rated Movies</h3>
+        <div class="bar"></div>
+      </div>
+      <div class="rail">
+        <button class="rail-btn prev" aria-label="Scroll left">‹</button>
+        <div id="rail-top-movies" class="rail-track"></div>
+        <button class="rail-btn next" aria-label="Scroll right">›</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="index.js" defer></script>
+</body>
+</html>

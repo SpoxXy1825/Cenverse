@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CineVerse — Watch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="watch-page">
+  <!-- Back Button -->
+  <button class="back-btn" onclick="history.back()">← Back</button>
+
+  <!-- Player Section -->
+  <main class="watch-container">
+    <div id="playerWrapper" class="player-wrapper">
+      <iframe id="playerFrame" class="player-frame" allowfullscreen></iframe>
+    </div>
+
+    <!-- Metadata -->
+    <section id="mediaMeta" class="media-meta">
+      <h1 id="mediaTitle"></h1>
+      <p id="mediaInfo"></p>
+      <p id="mediaOverview"></p>
+    </section>
+
+    <!-- Seasons -->
+    <section id="seasonsSection" class="seasons-section hidden">
+      <h2>Seasons</h2>
+      <select id="seasonsDropdown"></select>
+    </section>
+
+    <!-- Episodes -->
+    <section id="episodesSection" class="episodes-section hidden">
+      <h2>Episodes</h2>
+      <div id="episodesList" class="episodes-list"></div>
+    </section>
+
+    <!-- Up Next -->
+    <div id="upNext" class="up-next hidden">
+      <p>Up Next: <span id="upNextTitle"></span></p>
+      <button id="playNowBtn">▶ Play Now</button>
+      <span id="countdown"></span>
+    </div>
+  </main>
+
+  <script src="watch.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Welcome to CineVerse</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="welcome-page">
+  <!-- Video Background -->
+  <div class="video-bg">
+    <iframe id="bgVideo" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    <div class="overlay"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="welcome-content">
+    <h1 class="welcome-title">CineVerse</h1>
+    <h2 class="welcome-tagline" id="typingText"></h2>
+    <button class="enter-btn" onclick="window.location.href='index.html'">Enter Now</button>
+
+    <!-- Trending Carousel -->
+    <div class="trending-section">
+      <h3>🔥 Trending Now</h3>
+      <div class="carousel" id="trendingCarousel"></div>
+    </div>
+  </div>
+
+  <script src="welcome.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CineVerse — Series</title>
+  <link rel="stylesheet" href="series.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <h1 class="brand" onclick="location.href='welcome.html'">CineVerse</h1>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a class="active" href="series.html">Series</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-inner">
+      <h2 id="hero-title" class="hero-title">Loading...</h2>
+      <p id="hero-desc" class="hero-subtitle">Please wait...</p>
+      <button id="hero-watch" class="btn">▶ Watch Now</button>
+    </div>
+  </section>
+
+  <!-- SEARCH -->
+  <section class="search-section">
+    <div class="search-wrapper" role="search">
+      <span class="search-icon">🔎</span>
+      <input
+        id="searchInput"
+        class="search-input"
+        type="text"
+        placeholder="Search series or actors…"
+        aria-label="Search series"
+        autocomplete="off"
+      />
+      <button id="clearBtn" class="clear-btn" aria-label="Clear">✕</button>
+      <div class="chips" role="tablist" aria-label="Search filter">
+        <button class="chip" data-filter="multi">All</button>
+        <button class="chip active" data-filter="tv">Series</button>
+        <button class="chip" data-filter="movie">Movies</button>
+      </div>
+      <ul id="suggestions" class="suggestions" role="listbox"></ul>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="content">
+    <!-- Popular Series -->
+    <section class="rail-section">
+      <div class="section-header">
+        <h3 class="section-title"><span class="accent">🌟</span> Popular Series</h3>
+      </div>
+      <div class="rail">
+        <button class="rail-btn prev">‹</button>
+        <div id="rail-popular-series" class="rail-track"></div>
+        <button class="rail-btn next">›</button>
+      </div>
+    </section>
+
+    <!-- Top Rated -->
+    <section class="rail-section">
+      <div class="section-header">
+        <h3 class="section-title"><span class="accent">🏆</span> Top Rated</h3>
+      </div>
+      <div class="rail">
+        <button class="rail-btn prev">‹</button>
+        <div id="rail-top-series" class="rail-track"></div>
+        <button class="rail-btn next">›</button>
+      </div>
+    </section>
+
+    <!-- Airing Today -->
+    <section class="rail-section">
+      <div class="section-header">
+        <h3 class="section-title"><span class="accent">📺</span> Airing Today</h3>
+      </div>
+      <div class="rail">
+        <button class="rail-btn prev">‹</button>
+        <div id="rail-airing-today" class="rail-track"></div>
+        <button class="rail-btn next">›</button>
+      </div>
+    </section>
+
+    <!-- On The Air -->
+    <section class="rail-section">
+      <div class="section-header">
+        <h3 class="section-title"><span class="accent">📡</span> On The Air</h3>
+      </div>
+      <div class="rail">
+        <button class="rail-btn prev">‹</button>
+        <div id="rail-on-the-air" class="rail-track"></div>
+        <button class="rail-btn next">›</button>
+      </div>
+    </section>
+
+    <!-- Genres -->
+    <section class="rail-section">
+      <div class="section-header">
+        <h3 class="section-title"><span class="accent">🎭</span> Genres</h3>
+      </div>
+      <div class="rail">
+        <button class="rail-btn prev">‹</button>
+        <div id="rail-action" class="rail-track"></div>
+        <div id="rail-comedy" class="rail-track"></div>
+        <div id="rail-drama" class="rail-track"></div>
+        <div id="rail-scifi" class="rail-track"></div>
+        <button class="rail-btn next">›</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="series.js" defer></script>
+</body>
+</html>
